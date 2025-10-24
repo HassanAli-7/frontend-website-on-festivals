@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Festivals.com</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- aos -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    .mission-box {
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .mission-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .icon-box {
+      font-size: 40px;
+      color: #EAB308;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+ <header>
+    <div class="setting2">
+      <nav class="navbar navbar-expand-lg navbar-dark custom-nav py-4 px-5 shadow-sm fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="images/logo.png" alt="Festivals.com Logo" style="height:41px;width:150px;margin-right:10px; display: flex;" onerror="this.style.display='none'">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="setting">
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Religion</a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                    <li><a class="dropdown-item" href="#islam-section">Islam</a></li>
+                    <li><a class="dropdown-item" href="#hinduism-section">Hinduism</a></li>
+                    <li><a class="dropdown-item" href="#buddhism-section">Buddhism</a></li>
+                    <li><a class="dropdown-item" href="#christianity-section">Christianity</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#book">Books</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+<section id="home" class="home-section">
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/Featured-image-Eid-day-at-Jama-Masjid-Delhi-India (1).jpg" class="d-block w-100" alt="..." style="object-fit: cover;">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Islam</h5>
+        <p>Islam is a monotheistic faith based on the teachings of Prophet Muhammad (peace be upon him).</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/religion/pexels-est1307-250177.jpg" class="d-block w-100" alt="..." style="object-fit: cover;">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Christianity</h5>
+        <p>Christianity is centered on the life and teachings of Jesus Christ, who preached love and mercy.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/religion/diwali.webp" class="d-block w-100" alt="..." style="object-fit: cover;">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Hinduism</h5>
+        <p>Hinduism is among the world’s oldest living traditions and honors many paths to the divine.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+
+
+
+<section id="festival" class="about-section py-5">
+  <div class="container">
+    <h1 class="text-center mb-5">Welcome To Festivals</h1>
+    <p class="lead text-center mb-5">
+      Festivals.com celebrates the diversity of traditions and cultures from around the world.
+      Discover the stories, rituals and significance behind major festivals across different religions.
+    </p>
+    </div>
+  </section>
+  <section class="intro text-center py-5">
+    <div class="container">
+      <h1 class="mb-3">About Festivals.com</h1>
+      <p class="lead">Discover our mission, values and what we bring to you</p>
+    </div>
+  </section>
+<section id="about">
+    <div class="row g-4">
+      <div class="col-md-6" data-aos="fade-right" data-aos-duration="1000">
+        <div class="about-card p-4">
+          <h2>Who We Are</h2>
+          <p>
+            Festivals.com is a comprehensive platform that brings together information about festivals celebrated across the world. 
+            Our goal is to make it easy for users to explore festivals by religion and culture with images, history, and books.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-6" data-aos="fade-left" data-aos-duration="1000">
+        <div class="about-card p-4">
+          <h2>Our Mission</h2>
+          <ul>
+            <li>Provide categorized information about festivals across different religions</li>
+            <li>Include history, significance, dates, and images of each festival</li>
+            <li>Offer books and downloadable resources for deeper knowledge</li>
+            <li>Create a user-friendly experience to explore cultural diversity</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="about-card p-4" data-aos="fade-right" data-aos-duration="1000">
+          <h2>What You'll Find Here</h2>
+          <p>
+            From Islamic Eid celebrations to Hindu Diwali, Buddhist Vesak, and Christian Christmas, 
+            our site offers a structured and user-friendly experience to explore cultural diversity.
+            Each festival includes detailed information about dates, historical significance, and cultural practices.
+          </p>
+        </div>
+      </div>
+      <div class="col-md-6" data-aos="fade-left" data-aos-duration="1000">
+        <div class="about-card p-4">
+          <h2>Get in Touch</h2>
+          <p>
+            For any queries, feedback, or suggestions, please visit our 
+            <a href="#contact" class="contact2">Contact Section</a>. We'd love to hear from you and 
+            continuously improve our platform to serve you better.
+          </p>
+        </div>
+      </div>
+      <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Our Mission & Vision</h2>
+        <p class="lead">We aim to educate, connect, and celebrate through culture and technology.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-4"  data-aos="zoom-in-right" data-aos-duration="1000">
+          <div class="mission-box text-center" style="background-color: white;">
+            <div class="icon-box"><i class="fas fa-globe"></i></div>
+            <h4>Global Connection</h4>
+            <p>We bring together festivals from around the world to promote cultural awareness and unity.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-duration="1000">
+          <div class="mission-box text-center" style="background-color: white;">
+            <div class="icon-box"><i class="fas fa-book-open"></i></div>
+            <h4>Knowledge Sharing</h4>
+            <p>Providing accurate, engaging, and educational content about traditions and their roots.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in-left" data-aos-duration="1000">
+          <div class="mission-box text-center" style="background-color: white;">
+            <div class="icon-box"><i class="fas fa-heart"></i></div>
+            <h4>Celebrating Diversity</h4>
+            <p>Encouraging respect, understanding, and joy through the celebration of differences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    </div>
+  </div>
+  <!-- Mission Section -->
+  
+</section>
+<!-- Religion Sections -->
+ <section class="intro text-center py-5">
+    <div class="container">
+      <h1 class="mb-3">Islamic Festivals</h1>
+      <p class="lead">Major Islamic celebrations follow the lunar Hijri calendar and commemorate worship, sacrifice, and community.</p>
+    </div>
+  </section>
+
+<section id="islam-section" class="religion-section py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="religion-info">
+          <h3>About Islamic Festivals</h3>
+          <p>Islam has two main festivals: Eid al-Fitr and Eid al-Adha. These festivals are based on the Islamic lunar calendar and celebrate important events in Islamic history.</p>
+          <h4>Major Festivals:</h4>
+          <ul>
+            <li><strong>Eid al-Fitr:</strong> Festival of Breaking the Fast (end of Ramadan)</li>
+            <li><strong>Eid al-Adha:</strong> Festival of Sacrifice (during Hajj pilgrimage)</li>
+            <li><strong>Ramadan:</strong> Holy month of fasting and prayer</li>
+            <li><strong>Hajj:</strong> Hajj is an annual Islamic pilgrimage to Mecca</li>
+          </ul>
+          <a href="religions/islam.html" class="theme-btn">For Islamic Festivals</a>
+        </div>
+      </div>
+      <div class="col-md-6" data-aos="zoom-in-down" data-aos-duration="1000">
+        <img src="images/eid-1240435414.avif" class="img-fluid rounded" alt="Eid Celebration">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="intro text-center py-5">
+    <div class="container">
+      <h1 class="mb-3">Hindu Festivals</h1>
+      <p class="lead">Hindu festivals are vibrant community celebrations rich in symbolism, devotion, and cultural expression.</p>
+    </div>
+  </section>
+
+<section id="hinduism-section" class="religion-section py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6" data-aos="zoom-in-down" data-aos-duration="1000">
+        <img src="images/religion/Hinduism-Ganesh-Chaturthi-Festival-immersion-Ganesha-Yamuna-River-New-Delhi.webp" class="img-fluid rounded" alt="Hindu Festival">
+      </div>
+      <div class="col-md-6">
+        <div class="religion-info">
+          <h3>About Hindu Festivals</h3>
+          <p>Hinduism celebrates numerous festivals throughout the year, each with its own significance and rituals. These festivals are based on lunar and solar calendars.</p>
+          <h4>Major Festivals:</h4>
+          <ul>
+            <li><strong>Diwali:</strong> Festival of Lights (most popular)</li>
+            <li><strong>Holi:</strong> Festival of Colors (spring festival)</li>
+            <li><strong>Maha shivratri:</strong> The great night of Lord Shiva</li>
+            <li><strong>Ganesh Chaturthi:</strong> Birth of Lord Ganesha</li>
+          </ul>
+          <a href="religions/hinduism.html" class="theme-btn">For Hindu Festivals</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <section class="intro text-center py-5">
+    <div class="container">
+      <h1 class="mb-3">Buddhist Festivals</h1>
+      <p class="lead">Buddhist festivals honor the life of the Buddha and the path of wisdom, ethics, and meditation.</p>
+    </div>
+  </section>
+<section id="buddhism-section" class="religion-section py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="religion-info">
+          <h3>About Buddhist Festivals</h3>
+          <p>Buddhist festivals commemorate important events in the life of Buddha and celebrate the teachings of Buddhism. These festivals emphasize meditation, compassion, and mindfulness.</p>
+          <h4>Major Festivals:</h4>
+          <ul>
+            <li><strong>Vesak:</strong> Buddha's birth, enlightenment, and death</li>
+            <li><strong>Magha Puja:</strong> Day of the Sangha (monastic community)</li>
+            <li><strong>Dharma Day:</strong> First teaching of Buddha</li>
+            <li><strong>Kathina Ceremony:</strong> The festival of Buddhist monks</li>
+          </ul>
+          <a href="religions/buddhism.html" class="theme-btn">For Buddhist Festivals</a>
+        </div>
+      </div>
+      <div class="col-md-6" data-aos="zoom-in-down" data-aos-duration="1000">
+        <img src="images/religion/pexels-buddhism-937465.jpg" class="img-fluid rounded" alt="Buddhist Festival">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="intro text-center py-5">
+    <div class="container">
+      <h1 class="mb-3">Christian Festivals</h1>
+      <p class="lead">Key celebrations in Christianity commemorate events in the life of Jesus Christ and the liturgical calendar.</p>
+    </div>
+  </section>
+
+<section id="christianity-section" class="religion-section py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6" data-aos="zoom-in-down" data-aos-duration="1000">
+        <img src="images/religion/holy weak.jpg" class="img-fluid rounded" alt="Christian Festival">
+      </div>
+      <div class="col-md-6">
+        <div class="religion-info">
+          <h3>About Christian Festivals</h3>
+          <p>Christian festivals celebrate the life and teachings of Jesus Christ. These festivals follow the liturgical calendar and include both fixed and movable feasts.</p>
+          <h4>Major Festivals:</h4>
+          <ul>
+            <li><strong>Christmas:</strong> Birth of Jesus Christ</li>
+            <li><strong>Easter:</strong> Resurrection of Christ</li>
+            <li><strong>Good Friday:</strong> Crucifixion of Christ</li>
+            <li><strong>Epiphany:</strong> The three Kings day</li>
+          </ul>
+          <a href="religions/christian.html" class="theme-btn">For Christian Festivals</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- gallery -->
+    <section class="intro text-center py-5">
+    <div class="container">
+      <h1 class="mb-3">Our Festival Gallery</h1>
+      <p class="lead">Snapshots of celebrations from different religions and cultures around the world</p>
+    </div>
+  </section>
+     <section id="gallery" class="gallery-section py-5">
+  <div class="container">
+    <h3 class="text-center mb-4">Featured Festival Images</h3>
+    <div class="row g-3 mb-5">
+      <div class="col-6 col-md-4 col-lg-3 d-flex h-50" data-aos="flip-left" data-aos-duration="1000">
+        <div class="card hinduismm w-100 h-80">
+          <img src="images/religion/dewal.webp" class="card-img-top" alt="Diwali" style="height: 30vh;">
+          <div class="card-body text-center py-2 d-flex flex-column">
+            <p class="card-text mb-0"><strong>Diwali</strong></p>
+            <small class="text-muted">Hindu Festival of Lights</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 d-flex" data-aos="flip-right" data-aos-duration="1000">
+        <div class="card christianityy w-100">
+          <img src="images/religion/christmass.jpg" class="card-img-top" alt="Christmas" style="height: 30vh;">
+          <div class="card-body text-center py-2 d-flex flex-column">
+            <p class="card-text mb-0"><strong>Christmas</strong></p>
+            <small class="text-muted">Christian Celebration</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 d-flex" data-aos="flip-left" data-aos-duration="1000">
+        <div class="card islamm w-100">
+          <img src="images/religion/🌙✨ Eid Mubarak _ Shukr aur Sabr ke Saath.jpg" class="card-img-top" alt="Eid" style="height: 30vh; object-fit: fill;">
+          <div class="card-body text-center py-2 d-flex flex-column">
+            <p class="card-text mb-0"><strong>Eid ul-adha</strong></p>
+            <small class="text-muted">Islamic Festival</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 d-flex" data-aos="flip-right" data-aos-duration="1000">
+        <div class="card buddhismm w-100">
+          <img src="images/religion/vesak.avif" class="card-img-top" alt="Vesak" style="height: 30vh;">
+          <div class="card-body text-center py-2 d-flex flex-column">
+            <p class="card-text mb-0"><strong>Vesak</strong></p>
+            <small class="text-muted">Buddhist Buddha Day</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+</section>
+<section id="gallery2" class="gallery-section py-5">
+  <div class="container">
+    <!-- religion gallery -->
+    <h3 class="text-center mb-4">More Festival Images</h3>
+    <div class="row g-3">
+      <div class="col-md-4 d-flex" data-aos="zoom-in-right" data-aos-duration="1000">
+        <div class="card islam w-100">
+          <img src="images/religion/pexels-islam-2989625.jpg" class="card-img-top" alt="Eid ul Fitr">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text text-center"><strong>Eid ul-Fitr</strong></p>
+            <small class="text-muted d-block text-center">Festival of Breaking the Fast</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="card hinduism w-100" data-aos="zoom-in" data-aos-duration="1000">
+          <img src="images/religion/holi.jpg" class="card-img-top" alt="Diwali">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text text-center"><strong>Holi</strong></p>
+            <small class="text-muted d-block text-center">Festival of Colors</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="card christianity w-100" data-aos="zoom-in-left" data-aos-duration="1000">
+          <img src="images/religion/easter-bunny_600x600.webp" class="card-img-top" alt="Christmas">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text text-center"><strong>Easter</strong></p>
+            <small class="text-muted d-block text-center">Resurrection of Jesus</small>
+          </div>
+        </div>
+      </div>
+      <a href="gallery.html" class="theme-btn d-block mx-auto text-center">View More</a>
+    </div>
+  </div>
+</section>
+
+<!-- book -->
+ <section id="book" class="books-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Major Festival Books & Resources</h2>
+    <p class="text-center mb-5">Download comprehensive guides and books about various festivals.</p>
+ <!-- <section id="books" class="books-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Festival Books & Resources</h2>
+    <p class="text-center mb-5">Download comprehensive guides and books about various festivals</p> -->
+    
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3" data-aos="fade-right" data-aos-duration="1000">
+        <div class="book-card text-center">
+          <div class="book-icon mb-3">
+            <i class="fas fa-book fa-3x text-primary"></i>
+          </div>
+          <h5>Eid Festival Guide</h5>
+          <p>Complete guide to Islamic festivals including Eid al-Fitr and Eid al-Adha</p>
+          <div class="d-grid gap-2">
+            <a href="festivals/eid.html" class="btn btn-primary">Read Details</a>
+            <a href="downloads/Eid_ul_Fitr_Festival.docx" class="btn btn-outline-primary" download>Download PDF</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-right" data-aos-duration="1000">
+        <div class="book-card text-center">
+          <div class="book-icon mb-3">
+            <i class="fas fa-book fa-3x text-success"></i>
+          </div>
+          <h5>Diwali Festival Guide</h5>
+          <p>Comprehensive guide to the Festival of Lights and its significance</p>
+          <div class="d-grid gap-2">
+            <a href="festivals/diwali.html" class="btn btn-success">Read Details</a>
+            <a href="downloads/diwali.docx" class="btn btn-outline-success" download>Download PDF</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000">
+        <div class="book-card text-center">
+          <div class="book-icon mb-3">
+            <i class="fas fa-book fa-3x text-info"></i>
+          </div>
+          <h5>Christmas Festival Guide</h5>
+          <p>Complete guide to Christmas celebrations around the world</p>
+          <div class="d-grid gap-2">
+            <a href="festivals/christmas.html" class="btn btn-info">Read Details</a>
+            <a href="downloads/christmass.docx" class="btn btn-outline-info" download>Download PDF</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-left" data-aos-duration="1000">
+        <div class="book-card text-center">
+          <div class="book-icon mb-3">
+            <i class="fas fa-book fa-3x text-warning"></i>
+          </div>
+          <h5>Vesak Festival Guide</h5>
+          <p>Guide to Buddhist festivals including Vesak and other important days</p>
+          <div class="d-grid gap-2">
+            <a href="festivals/vesak.html" class="btn btn-warning">Read Details</a>
+            <a href="downloads/vesak.docx" class="btn btn-outline-warning" download>Download PDF</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Recommended Books</h2>
+      <div class="row g-4">
+        <!-- Row 1 -->
+        <div class="col-md-4" data-aos="zoom-in-right" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/islam book.jpg" class="card-img-top" alt="Festivals of the World" onerror="this.style.display='none'" style="height: 50vh; object-fit: fill;">
+            <div class="card-body">
+              <h5 class="card-title">The Blessed Days and Nights of the Islamic Year</h5>
+              <p class="card-text">The blessed days, nights, and months are each a distinctive sign of islam. They are celebrated by Muslims all around the world in due respect to their unique worth and sanctity that make them distinct from the rest of the year.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $9.05</p>
+              <button class="btn-theme" onclick="downloadBook('Days and Nights of the Islamic Year')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/hi.jpg" class="card-img-top" alt="Religious Festivals" onerror="this.style.display='none'" style="height: 50vh; object-fit: fill;">
+            <div class="card-body">
+              <h5 class="card-title">The book of Hindu festivals and ceremonies</h5>
+              <p class="card-text">Book to understand hinduism festivals and ceremonies to see how they celebrate what they eats on their festivals. Read this book to find out the answers to these questions and more.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $17.23</p>
+              <button class="btn-theme" onclick="downloadBook('Hindu festivals and ceremonies')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in-left" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/christianity boook.jpg" class="card-img-top" alt="Rituals and Traditions" onerror="this.style.display='none'" style="height: 50vh; object-fit: fill;">
+            <div class="card-body">
+              <h5 class="card-title">Heortology: A History of the Christian Festivals From Their Origin to the Present Day</h5>
+              <p class="card-text">This comprehensive guide meticulously examines the history and significance of ecclesiastical festivals in Christianity.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $30.42</p>
+               <button class="btn-theme" onclick="downloadBook(' A History of the Christian Festivals')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+         <a href="books.html" class="theme-btn d-block mx-auto text-center">View More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact-section py-5">
+  <div class="container">
+    <h1 class="text-center mb-5">Contact Us</h1>
+    <p class="text-center mb-5">We'd love to hear from you! Send us your questions, feedback, or suggestions.</p>
+    <p style="text-align:center; color:#334155;">
+Use this form to contact us, send your feedback, or ask any queries about festivals.
+</p>
+    <div class="row">
+      <div class="col-lg-8">
+        <h3 class="mb-4">Send us a Message</h3>
+       <form onsubmit="return change(this)">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" required placeholder="Your Name">
+              <span id="spanname" style="color: red;"></span>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required placeholder="Your Email">
+               <span id="spanemail" style="color: red;"></span>
+            </div>
+            <h3 class="mb-4">Send Us Your Feedback or Query</h3>
+<p class="text-muted mb-4">
+We value your opinions! Please share your thoughts, questions, or suggestions below.
+</p>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" required rows="5" placeholder="Write your message here"></textarea>
+              <span id="spantext" style="color: red;"></span>
+            </div>
+            <button type="submit" class="btn-theme">Send Message</button>
+          </form>
+          </div>
+      <div class="col-lg-4">
+        <h3 class="mb-4">Get in Touch</h3>
+        <div class="contact-info">
+          <div class="mb-4">
+            <h5><i class="fas fa-envelope me-2"></i>Email</h5>
+            <p><a href="mailto:info@festivals.com">info@festivals.com</a></p>
+          </div>
+          <div class="mb-4">
+            <h5><i class="fas fa-phone me-2"></i>Phone</h5>
+            <p><a href="tel:+1234567890">+1 (234) 567-8900</a></p>
+          </div>
+          <div class="mb-4">
+            <h5><i class="fas fa-map-marker-alt me-2"></i>Address</h5>
+            <p>123 Festival Street<br>Cultural District<br>Global City, GC 12345</p>
+          </div>
+          <div class="mb-4">
+            <h5><i class="fas fa-clock me-2"></i>Response Time</h5>
+            <p>We typically respond within 24-48 hours</p>
+          </div>
+        </div>
+        
+        <h5 class="mb-3">Follow Us</h5>
+        <div class="footer-icons">
+          <a href="https://www.facebook.com" class="me-3"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com" class="me-3"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com" class="me-3"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/HassanAli-7" class="me-3"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-custom">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h4>Main Sections</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#book">Books</a></li>
+          <li><a href="#contact">Contact / Queries</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h4>Religions</h4>
+        <ul class="footer-links">
+          <li><a href="#islam-section">Islam</a></li>
+          <li><a href="#hinduism-section">Hinduism</a></li>
+          <li><a href="#buddhism-section">Buddhism</a></li>
+          <li><a href="#christianity-section">Christianity</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h4>Follow Us</h4>
+        <div class="footer-icons">
+          <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/HassanAli-7"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+    </div>
+    <hr>
+    <p class="text-center mb-0">&copy; 2025 Festivals.com | All Rights Reserved</p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- java -->
+<script src="js/script.js"></script>
+<script>
+function change(form) {
+  let name = document.getElementById('name').value.trim();
+  let email = document.getElementById('email').value.trim();
+  let text = document.getElementById('message').value.trim();
+
+  let nameRegex = /^[A-Za-z\s]{3,}$/;
+  let emailRegex = /^[a-zA-Z0-9](\.?[a-zA-Z0-9_-])*@[a-zA-Z0-9-]+\.[a-zA-Z]{2,}$/;
+  let messageRegex = /^.{4,}$/;
+
+  let valid = true;
+
+  if (!nameRegex.test(name)) {
+    document.getElementById('spanname').textContent = "Please enter a valid name!";
+    valid = false;
+  } else {
+    document.getElementById('spanname').textContent = "";
+  }
+  if (!emailRegex.test(email)) {
+    document.getElementById('spanemail').textContent = "Please enter a valid email!";
+    valid = false;
+  } else {
+    document.getElementById('spanemail').textContent = "";
+  }
+  if (!messageRegex.test(text)) {
+    document.getElementById('spantext').textContent = "Please write at least 4 characters";
+    valid = false;
+  } else {
+    document.getElementById('spantext').textContent = "";
+  }
+  if (valid) {
+    alert("Form submitted successfully!");
+    form.reset();
+  }
+  return valid;
+}
+</script>
+
+ <script>
+    function downloadBook(bookName) {
+      alert(bookName + " Book Downloaded Successfully!");
+    }
+  </script>
+<!-- aos -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

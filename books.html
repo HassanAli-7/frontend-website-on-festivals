@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books - Festivals.com</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- <link rel="stylesheet" href="css/books.css"> -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="setting2">
+      <nav class="navbar navbar-expand-lg navbar-dark custom-nav py-4 px-5 shadow-sm fixed-top">
+        <div class="container-fluid">
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="images/logo.png" alt="Festivals.com Logo" style="height:41px;width:150px;margin-right:10px; display: flex;" onerror="this.style.display='none'">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="setting">
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#about">About Us</a></li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Religion</a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                    <li><a class="dropdown-item" href="index.html#islam-section">Islam</a></li>
+                    <li><a class="dropdown-item" href="index.html#hinduism-section">Hinduism</a></li>
+                    <li><a class="dropdown-item" href="index.html#buddhism-section">Buddhism</a></li>
+                    <li><a class="dropdown-item" href="index.html#christianity-section">Christianity</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="index.html#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#book">Books</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+<!-- banner -->
+  <section class="hero-banner d-flex align-items-center justify-content-center text-center">
+    <div class="banner-content">
+      <h1>Festival Books</h1>
+      <p>Discover the rich history and traditions of world festivals through our curated book collection</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <h2 class="mb-4">Recommended Books</h2>
+      <div class="row g-4">
+        <div class="col-md-4"data-aos="flip-left" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/islam.jpg" class="card-img-top" alt="Festivals of the World" onerror="this.style.display='none'">
+            <div class="card-body">
+              <h5 class="card-title">Islamic Festivals and Traditions</h5>
+              <p class="card-text">See all formats and editions
+Each of the major islamic holidays and festivals includes unique traditions and customs.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $24.99</p>
+              <button class="btn-theme" onclick="downloadBook('Islamic Festivals')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-down" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/christian.jpg" class="card-img-top" alt="Religious Festivals" onerror="this.style.display='none'">
+            <div class="card-body">
+              <h5 class="card-title">Christian Festivals and Traditions</h5>
+              <p class="card-text">
+See all formats and editions
+Each of the major Christian holidays and festivals includes unique traditions and customs.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $17.7</p>
+              <button class="btn-theme" onclick="downloadBook('Christian Festivals and Traditions')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-right" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/hindu2.jpg" class="card-img-top" alt="Rituals and Traditions" onerror="this.style.display='none'">
+            <div class="card-body">
+              <h5 class="card-title">Hindu Festivals and Traditions</h5>
+              <p class="card-text">See all formats and editions
+Each of the major Hindu holidays and festivals includes unique traditions and customs.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $22.99</p>
+             <button class="btn-theme" onclick="downloadBook('Hindu Festivals and Traditions')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        
+
+
+        <div class="col-md-4" data-aos="flip-left" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/budd.jpg" class="card-img-top" alt="Islamic Festivals" onerror="this.style.display='none'">
+            <div class="card-body">
+              <h5 class="card-title">Buddhist Festivals and Traditions</h5>
+              <p class="card-text">Each of the major Buddhist holidays and festivals includes special traditions and customs.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $28.86</p>
+              <button class="btn-theme" onclick="downloadBook('Buddhist Festivals and Traditions')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-down" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/islam book.jpg" class="card-img-top" alt="Hindu Festivals" onerror="this.style.display='none'">
+            <div class="card-body">
+              <h5 class="card-title">The Blessed Days and Nights of the Islamic Year</h5>
+              <p class="card-text">The blessed days, nights, and months are each a distinctive sign of islam. They are celebrated by Muslims all around the world in due respect to their unique worth and sanctity that make them distinct from the rest of the year.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $9.05</p>
+              <button class="btn-theme" onclick="downloadBook('Days and Nights of the Islamic Year')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-right" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/christianity boook.jpg" class="card-img-top" alt="Christian Celebrations" onerror="this.style.display='none'">
+            <div class="card-body">
+              <h5 class="card-title">Heortology: A History of the Christian Festivals From Their Origin to the Present Day</h5>
+              <p class="card-text">This comprehensive guide meticulously examines the history and significance of ecclesiastical festivals in Christianity.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $30.42</p>
+              <button class="btn-theme" onclick="downloadBook(' A History of the Christian Festivals')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+  
+
+        
+        <div class="col-md-4" data-aos="flip-left" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/hi.jpg" class="card-img-top" alt="Buddhist Festivals" onerror="this.style.display='none'" style="object-fit: fill;">
+            <div class="card-body">
+              <h5 class="card-title">The book of Hindu festivals and ceremonies</h5>
+              <p class="card-text">Book to understand hinduism festivals and ceremonies to see how they celebrate what they eats on their festivals. Read this book to find out the answers to these questions and more.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $17.23</p>
+           <button class="btn-theme" onclick="downloadBook('Hindu festivals and ceremonies')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-down" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/buudd.jpg" class="card-img-top" alt="Cultural Celebrations" onerror="this.style.display='none'" style="object-fit: fill;">
+            <div class="card-body">
+              <h5 class="card-title">Celebrating Buddhist Festivals</h5>
+              <p class="card-text">What do Buddhists believe? How do they celebrate what is important to them? Read this book to find out the answers to these questions and more.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $9.06</p>
+              <button class="btn-theme" onclick="downloadBook('Celebrating Buddhist Festivals')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-right" data-aos-duration="1000">
+          <div class="card h-100">
+            <img src="images/books/hindu-festivals-GQ33_l.jpg" class="card-img-top" alt="Festival Foods" onerror="this.style.display='none'" style="object-fit: fill;">
+            <div class="card-body">
+              <h5 class="card-title">Hindu Festivals, Fairs and Fasts</h5>
+              <p class="card-text">The books aim to enlighten individuals on the meaning and observance of rites, fasts, festivals, and fairs.</p>
+              <p class="text-muted mb-2"><strong>Price:</strong> $25.99</p>
+              <button class="btn-theme" onclick="downloadBook('Hindu Festivals, Fairs and Fasts')">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h4>Main Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="contact.html">Contact / Queries</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h4>Religions</h4>
+          <ul class="footer-links">
+            <li><a href="religions/islam.html">Islam</a></li>
+            <li><a href="religions/hinduism.html">Hinduism</a></li>
+            <li><a href="religions/buddhism.html">Buddhism</a></li>
+            <li><a href="religions/christian.html">Christianity</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h4>Follow Us</h4>
+          <h4>Follow Us</h4>
+        <div class="footer-icons">
+          <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/HassanAli-7"><i class="fa-brands fa-github"></i></a>
+        </div>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center mb-0">&copy; 2025 Festivals.com | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    function downloadBook(bookName) {
+      alert(bookName + " Book Downloaded Successfully!");
+    }
+  </script>
+
+<!-- aos -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

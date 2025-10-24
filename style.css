@@ -1,0 +1,698 @@
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #FAF9F6;
+  margin: 0;
+  padding: 0;
+  padding-top: 100px;
+  color: #334155; 
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, nav, .navbar-brand {
+  font-family: 'Montserrat', sans-serif;
+  color: #334155;
+}
+
+
+.custom-nav {
+  background-color: #1E293B;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 2px 10px rgba(30, 41, 59, 0.3);
+  z-index: 1030;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+
+
+.logo-text {
+  background: linear-gradient(45deg, #EAB308, #F59E0B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 500;
+  font-size: 1.8rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.logo-icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(45deg, #EAB308, #F59E0B);
+  border-radius: 50%;
+  margin-right: 10px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.logo-icon::before {
+  content: "🎉";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+  text-transform: uppercase;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #EAB308 !important;
+}
+
+.dropdown-menu {
+  background-color: white;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 4px 15px rgba(30, 41, 59, 0.1);
+}
+
+.dropdown-menu .dropdown-item {
+  color: #334155;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #EAB308;
+  color: #1E293B;
+}
+
+#slids{
+  height: 60vh;
+  /* width: 100%; */
+  border-radius: 15px;
+}
+.carousel-item{
+  height: 60vh;
+}
+
+.carousel-item img {
+  object-fit: cover;
+  height: 60vh;
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+}
+
+/* img:not(.carousel-item img) {
+  max-width: 100%;
+  height: auto;
+  display: block;
+} */
+.intro h1 {
+  font-family: 'Montserrat', sans-serif;
+  color: #334155;
+  font-weight: 700;
+}
+.intro p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #334155;
+}
+.festival-card{
+  display: block;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding-bottom: 1rem;
+  text-decoration: none;
+  color: #334155;
+  position: relative;
+}
+.festival-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  display: block;
+}
+
+.festival-card h5 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: #334155;
+}
+.festival-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.mb-5{
+  color: #334155; 
+}
+.featured h2 {
+  color: #334155;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+.featured-img img {
+  /* border:4px solid #6B3F69; */
+  transition: transform 0.3s ease;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.featured-img img:hover {
+  transform: scale(1.05);
+}
+
+/* footer */
+/* .footer-custom {
+  background:linear-gradient(to right, #8D5F8C, #6B3F69);
+  color: white;
+  font-family: 'Open Sans', sans-serif;
+
+}
+
+.footer-custom a {
+  color: white;
+  text-decoration: underline;
+} */
+
+
+
+/* <about> */
+ .hero-banner{
+  background: linear-gradient(rgba(30, 41, 59, 0.5), rgba(30, 41, 59, 0.5)), url('../images/festival-banner.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  border-radius: 15px;
+}
+
+.about-section h1 {
+  font-weight: 700;
+  color: #334155; 
+  text-align: center;
+}
+.about-section p{
+  text-align: center;
+}
+.about-card {
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.about-card h2 {
+  color: #334155;
+  margin-bottom: 15px;
+}
+.contact2{
+  color: #EAB308; 
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact2:hover {
+  color: #1E293B;
+  text-decoration: underline;
+}
+.lead{
+  text-align: center;
+}
+
+
+/* <gallery> */
+
+.hero-banner2{
+  background: linear-gradient(rgba(30, 41, 59, 0.5), rgba(30, 41, 59, 0.5)), url('../images/gallery-banner.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.card {
+  /* height: 400px; */
+  display: flex;
+  flex-direction: column;
+}
+/* .card img {
+  height: 100px;
+  object-fit: cover;
+  flex-shrink: 0;
+} */
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.card {
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, filter 0.3s ease;
+  background-color: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+.card:hover img {
+  filter: brightness(0.8);
+}
+
+h2 {
+  font-family: 'Montserrat', sans-serif;
+  color: #334155;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.card-body{
+  background-color: white;
+  color: #334155;
+  font-weight: 500;
+  border-radius: 2px;
+}
+.footer-custom{
+  width: 100%;
+}
+/* single */
+.about-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.religion-section {
+  scroll-margin-top: 80px;
+}
+
+#islam-section{
+  background-color: #E5E7EB;
+  border: 2px solid #E5E7EB;
+  border-radius: 15px;
+}
+#hinduism-section , #islam-section, #about, #hinduism-section,#buddhism-section, #christianity-section,#gallery,#gallery,#contact{
+  background-color: #E5E7EB;
+  border: 2px solid #E5E7EB;
+  border-radius: 15px;
+}
+.religion-info {
+  padding: 2rem;
+}
+
+.religion-info h3 {
+  color: #1E293B;
+  margin-bottom: 1rem;
+}
+
+.religion-info h4 {
+  color: #475569;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.book-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.book-icon {
+  color: #1E293B;
+}
+@media (max-width: 600px) {
+  .theme-btn {
+    width: 80%;
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+}
+.mx-auto {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.d-block {
+  display: block !important;
+}
+
+.contact-section {
+  scroll-margin-top: 80px;
+}
+
+.gallery-section {
+  scroll-margin-top: 80px;
+  clear: both;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-info h5 {
+  color: #1E293B;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info a {
+  color: #475569;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  color: #1E293B;
+  text-decoration: underline;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* contact us */
+.contact-banner {
+  background: linear-gradient(rgba(30, 41, 59, 0.5), rgba(30, 41, 59, 0.5)), url('../images/contact-banner.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 15px;
+}
+.contact-banner h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: white;
+}
+.contact-banner p {
+  font-size: 18px;
+  color: white;
+}
+
+
+.contact-section {
+  padding: 60px 0;
+}
+
+
+.section-title {
+  color: #334155;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+
+.form-control {
+  border-radius: 5px;
+  border: 1px solid #E5E7EB;
+  background-color: white;
+}
+
+.form-control:focus {
+  border-color: #EAB308;
+  box-shadow: 0 0 0 0.2rem rgba(234, 179, 8, 0.25);
+}
+.btn-theme {
+  background-color: #1E293B;
+  color: #EAB308;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn-theme:hover {
+  background-color: #1E293B;
+  transform: scale(1.05);
+}
+a.btn-theme{
+  text-decoration: none;
+  color: EAB308;
+}
+
+a.btn-theme:hover {
+  text-decoration: none;
+  color: #EAB308;
+}
+
+/* .btn-theme {
+  background-color: #1E293B; 
+  color: white; 
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-theme:hover {
+  background-color: #1E293B; 
+  color: #EAB308;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(30, 41, 59, 0.3);
+} */
+
+
+.contact-info li {
+  margin-bottom: 10px;
+}
+.textth {
+  color: #334155; 
+  text-decoration: none;
+}
+.textth:hover {
+  color: #EAB308;
+  text-decoration: underline;
+}
+.form-label{
+  color: #334155; 
+  font-weight: 500;
+}
+
+li{
+  color: #334155; 
+}
+.mt4{
+  color: #334155; 
+}
+
+
+
+/* footer */
+
+.footer-custom {
+  background-color: #1E293B;
+  color: white;
+  padding: 40px 0;
+  min-height: 350px;
+  box-shadow: 0 -2px 10px rgba(30, 41, 59, 0.3);
+  clear: both;
+  position: relative;
+  z-index: 2;
+}
+.footer-custom h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+.footer-links li {
+  margin-bottom: 8px;
+}
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-links a:hover {
+  color: #EAB308;
+}
+.footer-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: white;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+.footer-icons a:hover {
+  color: #EAB308; 
+}
+hr {
+  border-color: rgba(255, 255, 255, 0.302);
+  margin: 20px 0;
+}
+
+
+.festival-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.festival-tag.islam {
+  background-color: #10B981;
+  color: white;
+}
+
+.festival-tag.hinduism {
+  background-color: #F97316;
+  color: white;
+}
+
+.festival-tag.christianity {
+  background-color: #DC2626;
+  color: white;
+}
+
+.festival-tag.buddhism {
+  background-color: #EAB308;
+  color: #1E293B;
+}
+
+.card.islam {
+  border-top: 4px solid #10B981;
+}
+
+.card.hinduism {
+  border-top: 4px solid #F97316;
+}
+
+.card.christianity {
+  border-top: 4px solid #DC2626;
+}
+
+.card.buddhism {
+  border-top: 4px solid #EAB308;
+}
+
+.festival-card.islam {
+  border-top: 4px solid #10B981;
+}
+
+.festival-card.hinduism {
+  border-top: 4px solid #F97316;
+}
+
+.festival-card.christianity {
+  border-top: 4px solid #DC2626;
+}
+
+.festival-card.buddhism {
+  border-top: 4px solid #EAB308;
+}
+
+.download-link {
+  color: #EAB308;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.download-link:hover {
+  color: #10B981;
+  text-decoration: underline;
+}
+
+.download-icon {
+  color: #EAB308;
+  font-size: 1.1rem;
+}
+#sendd{
+  background-color: #1E293B;
+  border: 2px solid #1E293B;
+  font-size: medium;
+  color: #EAB308;
+}
+.buyn{
+  color: #EAB308;
+}
+
+
+.theme-btn {
+  background-color: #1E293B;
+  color: #EAB308;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.theme-btn:hover {
+  background-color: #1E293B;
+  transform: scale(1.05);
+}
+a.theme-btn {
+  text-decoration: none;
+  color: white;
+}
+
+a.theme-btn:hover {
+  text-decoration: none;
+  color: #EAB308;
+}
